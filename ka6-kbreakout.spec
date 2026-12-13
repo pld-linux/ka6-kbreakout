@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	5.94.0
 %define		qtver		5.15.2
 %define		kaname		kbreakout
 Summary:	Kbreakout
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications/Games
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	99889b3fde51890869e04b15305037a4
+# Source0-md5:	f3ab7859e8ca3721bd264ca566d16ea8
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6Gui-devel >= 5.11.1
@@ -105,6 +105,7 @@ rm -rf $RPM_BUILD_ROOT
 %files data -f %{kaname}.lang
 %defattr(644,root,root,755)
 %{_desktopdir}/org.kde.kbreakout.desktop
+%{_datadir}/config.kcfg/kbreakout.kcfg
 %{_iconsdir}/hicolor/128x128/apps/kbreakout.png
 %{_iconsdir}/hicolor/16x16/apps/kbreakout.png
 %{_iconsdir}/hicolor/22x22/apps/kbreakout.png
